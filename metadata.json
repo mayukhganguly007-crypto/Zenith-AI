@@ -1,0 +1,7 @@
+{
+  "name": "Zenith - Personal Resilience & Root Cause Engine",
+  "description": "A high-performance assistance application designed to maintain positivity through quantitative root-cause analysis and data-driven solutions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
